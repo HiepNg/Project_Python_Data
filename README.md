@@ -1,26 +1,8 @@
 # Poject3 - Python in Data
 Tạo dữ liệu cho hệ thống E-commerce OLTP bằng Python + Faker sau đó load vào PostgreSQL.
 ## Câu trúc thư mục
- Project3/
-├── src/
-│   └── project3/
-│       ├── gen_table/
-│       │   ├── __pycache__/
-│       │   ├── brand.py
-│       │   ├── category.py
-│       │   ├── product.py
-│       │   ├── promotion_product.py
-│       │   ├── promotion.py
-│       │   └── seller.py
-│       ├── connect.py
-│       ├── create_table.py
-│       ├── Insert.py
-│       └── schema.sql
-├── tests/
-│   └── __init__.py
-├── poetry.lock
-├── pyproject.toml
-├── README.md
+<img width="629" height="459" alt="image" src="https://github.com/user-attachments/assets/cbddc979-a1c6-4d46-b5b7-d03ba1d7f8ce" />
+
 ## Data schema
 brand ──────────────┐
                     ▼
