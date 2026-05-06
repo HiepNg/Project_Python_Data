@@ -4,12 +4,8 @@ Tạo dữ liệu cho hệ thống E-commerce OLTP bằng Python + Faker sau đ�
 <img width="629" height="459" alt="image" src="https://github.com/user-attachments/assets/cbddc979-a1c6-4d46-b5b7-d03ba1d7f8ce" />
 
 ## Data schema
-brand ──────────────┐
-                    ▼
-category ───────► product ◄─── seller
-                    │
-                    ▼
-promotion ──► promotion_product
+<img width="41" height="41" alt="image" src="https://github.com/user-attachments/assets/f4780444-8c69-415f-856f-9f31373cc955" />
+
 
 ## Cách chạy
 ### Bước 1 — Tạo database
