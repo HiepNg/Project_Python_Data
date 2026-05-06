@@ -4,7 +4,7 @@ Tạo dữ liệu cho hệ thống E-commerce OLTP bằng Python + Faker sau đ�
 <img width="629" height="459" alt="image" src="https://github.com/user-attachments/assets/cbddc979-a1c6-4d46-b5b7-d03ba1d7f8ce" />
 
 ## Data schema
-<img width="41" height="41" alt="image" src="https://github.com/user-attachments/assets/f4780444-8c69-415f-856f-9f31373cc955" />
+<img width="443" height="157" alt="image" src="https://github.com/user-attachments/assets/80530a42-4ce5-4bc0-8e3e-c556dec30cbb" />
 
 
 ## Cách chạy
